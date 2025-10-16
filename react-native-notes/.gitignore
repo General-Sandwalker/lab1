@@ -1,0 +1,10 @@
+node_modules/
+.expo/
+.expo-shared/
+yarn-error.log
+npm-debug.log
+dist/
+build/
+android/
+ios/
+.env
